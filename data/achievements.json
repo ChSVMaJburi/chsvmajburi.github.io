@@ -9,7 +9,7 @@
     "description": "Второй тур, Middle Primary Division, 6 класс.",
     "language": "en",
     "source": null,
-    "file": null
+    "file": "/assets/documents/imas-2016-gold-medal/v1.pdf"
   },
   {
     "id": "india-imc-2017",
@@ -21,7 +21,7 @@
     "description": "Second Runner-up, Team Contest, Key Stage II. 30 июля 2017 года.",
     "language": "en",
     "source": null,
-    "file": null
+    "file": "/assets/documents/india-imc-2017/v1.pdf"
   },
   {
     "id": "imso-2017",
@@ -33,7 +33,7 @@
     "description": "Участие в Science Olympiad, 20–24 ноября 2017 года.",
     "language": "en",
     "source": null,
-    "file": null
+    "file": "/assets/documents/imso-2017/v1.pdf"
   },
   {
     "id": "imas-2017-2018-silver-medal",
@@ -45,7 +45,7 @@
     "description": "Второй тур, Upper Primary Division, 7 класс.",
     "language": "en",
     "source": null,
-    "file": null
+    "file": "/assets/documents/imas-2017-2018-silver-medal/v1.pdf"
   },
   {
     "id": "imas-2018-2019-silver-medal",
@@ -57,7 +57,7 @@
     "description": "Второй тур, Junior Division, 8 класс.",
     "language": "en",
     "source": null,
-    "file": null
+    "file": "/assets/documents/imas-2018-2019-silver-medal/v1.pdf"
   },
   {
     "id": "tajik-math-2019",
@@ -69,7 +69,7 @@
     "description": "Второе место, 8 класс.",
     "language": "tg",
     "source": null,
-    "file": null
+    "file": "/assets/documents/tajik-math-2019/v1.pdf"
   },
   {
     "id": "ioi-2020",
@@ -93,7 +93,7 @@
     "description": "19–25 июня 2021 года; 195-е место, 189 баллов.",
     "language": "en",
     "source": "https://stats.ioinformatics.org/people/7295",
-    "file": null
+    "file": "/assets/documents/ioi-2021/v1.pdf"
   },
   {
     "id": "izho-2021-bronze-medal",
@@ -105,7 +105,7 @@
     "description": "Информатика, 8–12 января 2021 года.",
     "language": "en",
     "source": "https://izho.kz/contest/results-izho-2021/",
-    "file": null
+    "file": "/assets/documents/izho-2021-bronze-medal/v1.pdf"
   },
   {
     "id": "tajik-informatics-2021",
@@ -117,7 +117,7 @@
     "description": "Диплом I степени, 30 мая 2021 года.",
     "language": "tg",
     "source": null,
-    "file": null
+    "file": "/assets/documents/tajik-informatics-2021/v1.pdf"
   },
   {
     "id": "ilm-furugi-marifat-2021",
@@ -129,7 +129,7 @@
     "description": "Первое место в номинации информационных технологий, 19 ноября 2021 года.",
     "language": "tg",
     "source": "https://khovar.tj/2021/11/oliboni-davri-um-uriyavii-ozmuni-ilm-fur-i-marifat-muajyan-shudand/",
-    "file": null
+    "file": "/assets/documents/ilm-furugi-marifat-2021/v1.pdf"
   },
   {
     "id": "eurasian-team-2021",
@@ -153,7 +153,7 @@
     "description": "Командная олимпиада, 12 декабря 2021 года.",
     "language": "ru",
     "source": "https://nerc.itmo.ru/school/archive/2021-2022/ru-olymp-team-russia-2021-standings.html",
-    "file": null
+    "file": "/assets/documents/vkoshp-2021/v1.pdf"
   },
   {
     "id": "phystech-international-math-2021",
@@ -165,7 +165,7 @@
     "description": "Онлайн-этап, диплом III степени, 27 октября 2021 года.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/phystech-international-math-2021/v1.pdf"
   },
   {
     "id": "phystech-international-informatics-2021",
@@ -177,7 +177,7 @@
     "description": "Диплом II степени онлайн-этапа.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/phystech-international-informatics-2021/v1.pdf"
   },
   {
     "id": "hisor-recognition-2021",
@@ -189,7 +189,7 @@
     "description": "За первое место на республиканской олимпиаде, 26 августа 2021 года.",
     "language": "tg",
     "source": null,
-    "file": null
+    "file": "/assets/documents/hisor-recognition-2021/v1.pdf"
   },
   {
     "id": "izho-2022-bronze-medal",
@@ -201,7 +201,7 @@
     "description": "Информатика, 10–15 января 2022 года.",
     "language": "en",
     "source": "https://izho.kz/contest/results-izho-2022/",
-    "file": null
+    "file": "/assets/documents/izho-2022-bronze-medal/v1.pdf"
   },
   {
     "id": "itmo-2022",
@@ -213,7 +213,7 @@
     "description": "Диплом II степени, 11 класс.",
     "language": "ru",
     "source": "https://nerc.itmo.ru/school/ioip/standings-2022.html",
-    "file": null
+    "file": "/assets/documents/itmo-2022/v1.pdf"
   },
   {
     "id": "higher-test-2022",
@@ -225,7 +225,7 @@
     "description": "Диплом II степени, 11 класс.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/higher-test-2022/v1.pdf"
   },
   {
     "id": "mipt-olympiad-2022",
@@ -237,7 +237,7 @@
     "description": "Диплом II степени.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/mipt-olympiad-2022/v1.pdf"
   },
   {
     "id": "ioi-2022-bronze-medal",
@@ -285,7 +285,7 @@
     "description": "20 октября 2023 года. Подтверждает преподавание в юниорской олимпиадной группе в 2021/22 учебном году.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/hotam-teaching-certificate/v1.pdf"
   },
   {
     "id": "kulcha-demo-day-2025",
@@ -309,7 +309,7 @@
     "description": "Прикладная математика и информатика, 01.03.02; выдан 2 июля 2026 года.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/mipt-bachelor-diploma-2026/v1.pdf"
   },
   {
     "id": "kulcha-fastest-backend-award-2026",
@@ -321,7 +321,7 @@
     "description": "Награда за инженерную работу над KULCHA.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": "/assets/documents/kulcha-fastest-backend-award-2026/v1.pdf"
   },
   {
     "id": "ministry-family-recognition",
