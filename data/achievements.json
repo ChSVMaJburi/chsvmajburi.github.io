@@ -9,7 +9,23 @@
     "description": "Второй тур, Middle Primary Division, 6 класс.",
     "language": "en",
     "source": null,
-    "file": "/assets/documents/imas-2016-gold-medal/v1.pdf"
+    "file": "/assets/documents/imas-2016-gold-medal/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IMAS — Gold Medal",
+        "description": "Second round, Middle Primary Division, Grade 6.",
+        "category": "Mathematics",
+        "award": "Gold",
+        "issuer": "International Mathematics Assessments for Schools"
+      },
+      "tg": {
+        "title": "IMAS — медали тилло",
+        "description": "Даври дуюм, гурӯҳи Middle Primary, синфи 6.",
+        "category": "Математика",
+        "award": "Тилло",
+        "issuer": "International Mathematics Assessments for Schools"
+      }
+    }
   },
   {
     "id": "india-imc-2017",
@@ -21,7 +37,23 @@
     "description": "Second Runner-up, Team Contest, Key Stage II. 30 июля 2017 года.",
     "language": "en",
     "source": null,
-    "file": "/assets/documents/india-imc-2017/v1.pdf"
+    "file": "/assets/documents/india-imc-2017/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "India International Mathematics Competition",
+        "description": "Second Runner-up, Team Contest, Key Stage II. 30 July 2017.",
+        "category": "Mathematics",
+        "award": "Team award",
+        "issuer": "IIMC / City Montessori School"
+      },
+      "tg": {
+        "title": "India International Mathematics Competition",
+        "description": "Ҷойи сеюм дар мусобиқаи даставӣ, Key Stage II. 30 июли соли 2017.",
+        "category": "Математика",
+        "award": "Ҷоизаи даставӣ",
+        "issuer": "IIMC / City Montessori School"
+      }
+    }
   },
   {
     "id": "imso-2017",
@@ -33,7 +65,23 @@
     "description": "Участие в Science Olympiad, 20–24 ноября 2017 года.",
     "language": "en",
     "source": null,
-    "file": "/assets/documents/imso-2017/v1.pdf"
+    "file": "/assets/documents/imso-2017/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IMSO — Certificate of Participation",
+        "description": "Science Olympiad, 20–24 November 2017.",
+        "category": "Natural sciences",
+        "award": "Participation",
+        "issuer": "IMSO Organising Committee, Singapore"
+      },
+      "tg": {
+        "title": "IMSO — шаҳодатномаи иштирок",
+        "description": "Иштирок дар олимпиадаи илмҳои табиӣ, 20–24 ноябри соли 2017.",
+        "category": "Илмҳои табиӣ",
+        "award": "Иштирок",
+        "issuer": "Кумитаи тадорукоти IMSO, Сингапур"
+      }
+    }
   },
   {
     "id": "imas-2017-2018-silver-medal",
@@ -45,7 +93,23 @@
     "description": "Второй тур, Upper Primary Division, 7 класс.",
     "language": "en",
     "source": null,
-    "file": "/assets/documents/imas-2017-2018-silver-medal/v1.pdf"
+    "file": "/assets/documents/imas-2017-2018-silver-medal/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IMAS 2017/18 — Silver Medal",
+        "description": "Second round, Upper Primary Division, Grade 7.",
+        "category": "Mathematics",
+        "award": "Silver",
+        "issuer": "IMAS"
+      },
+      "tg": {
+        "title": "IMAS 2017/18 — медали нуқра",
+        "description": "Даври дуюм, гурӯҳи Upper Primary, синфи 7.",
+        "category": "Математика",
+        "award": "Нуқра",
+        "issuer": "IMAS"
+      }
+    }
   },
   {
     "id": "imas-2018-2019-silver-medal",
@@ -57,7 +121,23 @@
     "description": "Второй тур, Junior Division, 8 класс.",
     "language": "en",
     "source": null,
-    "file": "/assets/documents/imas-2018-2019-silver-medal/v1.pdf"
+    "file": "/assets/documents/imas-2018-2019-silver-medal/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IMAS 2018/19 — Silver Medal",
+        "description": "Second round, Junior Division, Grade 8.",
+        "category": "Mathematics",
+        "award": "Silver",
+        "issuer": "IMAS"
+      },
+      "tg": {
+        "title": "IMAS 2018/19 — медали нуқра",
+        "description": "Даври дуюм, гурӯҳи наврасон (Junior Division), синфи 8.",
+        "category": "Математика",
+        "award": "Нуқра",
+        "issuer": "IMAS"
+      }
+    }
   },
   {
     "id": "tajik-math-2019",
@@ -69,7 +149,23 @@
     "description": "Второе место, 8 класс.",
     "language": "tg",
     "source": null,
-    "file": "/assets/documents/tajik-math-2019/v1.pdf"
+    "file": "/assets/documents/tajik-math-2019/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "National Mathematics Olympiad",
+        "description": "Second place, Grade 8.",
+        "category": "Mathematics",
+        "award": "Second place",
+        "issuer": "Ministry of Education and Science of Tajikistan"
+      },
+      "tg": {
+        "title": "Олимпиадаи ҷумҳуриявӣ аз фанни математика",
+        "description": "Ҷойи дуюм, синфи 8.",
+        "category": "Математика",
+        "award": "Ҷойи дуюм",
+        "issuer": "Вазорати маориф ва илми Ҷумҳурии Тоҷикистон"
+      }
+    }
   },
   {
     "id": "ioi-2020",
@@ -81,7 +177,23 @@
     "description": "330-е место, 21 балл.",
     "language": "en",
     "source": "https://stats.ioinformatics.org/people/7295",
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "IOI 2020",
+        "description": "330th place, 21 points.",
+        "category": "Informatics",
+        "award": "Participation",
+        "issuer": "International Olympiad in Informatics"
+      },
+      "tg": {
+        "title": "IOI 2020",
+        "description": "Ҷойи 330-юм, 21 хол.",
+        "category": "Информатика",
+        "award": "Иштирок",
+        "issuer": "International Olympiad in Informatics"
+      }
+    }
   },
   {
     "id": "ioi-2021",
@@ -93,7 +205,23 @@
     "description": "19–25 июня 2021 года; 195-е место, 189 баллов.",
     "language": "en",
     "source": "https://stats.ioinformatics.org/people/7295",
-    "file": "/assets/documents/ioi-2021/v1.pdf"
+    "file": "/assets/documents/ioi-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IOI 2021 — Certificate of Participation",
+        "description": "19–25 June 2021; 195th place, 189 points.",
+        "category": "Informatics",
+        "award": "Participation",
+        "issuer": "IOI / National University of Singapore"
+      },
+      "tg": {
+        "title": "IOI 2021 — шаҳодатномаи иштирок",
+        "description": "19–25 июни соли 2021; ҷойи 195-ум, 189 хол.",
+        "category": "Информатика",
+        "award": "Иштирок",
+        "issuer": "IOI / National University of Singapore"
+      }
+    }
   },
   {
     "id": "izho-2021-bronze-medal",
@@ -105,7 +233,23 @@
     "description": "Информатика, 8–12 января 2021 года.",
     "language": "en",
     "source": "https://izho.kz/contest/results-izho-2021/",
-    "file": "/assets/documents/izho-2021-bronze-medal/v1.pdf"
+    "file": "/assets/documents/izho-2021-bronze-medal/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IZhO 2021 — Bronze Medal",
+        "description": "Computer science, 8–12 January 2021.",
+        "category": "Informatics",
+        "award": "Bronze",
+        "issuer": "International Zhautykov Olympiad"
+      },
+      "tg": {
+        "title": "IZhO 2021 — медали биринҷӣ",
+        "description": "Аз фанни информатика, 8–12 январи соли 2021.",
+        "category": "Информатика",
+        "award": "Биринҷӣ",
+        "issuer": "Олимпиадаи байналмилалии Жаутиков"
+      }
+    }
   },
   {
     "id": "tajik-informatics-2021",
@@ -117,7 +261,23 @@
     "description": "Диплом I степени, 30 мая 2021 года.",
     "language": "tg",
     "source": null,
-    "file": "/assets/documents/tajik-informatics-2021/v1.pdf"
+    "file": "/assets/documents/tajik-informatics-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "National Information Technology Olympiad",
+        "description": "First-degree diploma, 30 May 2021.",
+        "category": "Informatics",
+        "award": "First place",
+        "issuer": "Ministry of Education and Science of Tajikistan"
+      },
+      "tg": {
+        "title": "Олимпиадаи ҷумҳуриявӣ аз фанни технологияҳои иттилоотӣ",
+        "description": "Дипломи дараҷаи якум, 30 майи соли 2021.",
+        "category": "Информатика",
+        "award": "Ҷойи якум",
+        "issuer": "Вазорати маориф ва илми Ҷумҳурии Тоҷикистон"
+      }
+    }
   },
   {
     "id": "ilm-furugi-marifat-2021",
@@ -129,7 +289,23 @@
     "description": "Первое место в номинации информационных технологий, 19 ноября 2021 года.",
     "language": "tg",
     "source": "https://khovar.tj/2021/11/oliboni-davri-um-uriyavii-ozmuni-ilm-fur-i-marifat-muajyan-shudand/",
-    "file": "/assets/documents/ilm-furugi-marifat-2021/v1.pdf"
+    "file": "/assets/documents/ilm-furugi-marifat-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Ilm — furughi marifat (Илм — фурӯғи маърифат)",
+        "description": "First place in information technology, 19 November 2021.",
+        "category": "Informatics",
+        "award": "First place",
+        "issuer": "National competition, Tajikistan"
+      },
+      "tg": {
+        "title": "Илм — фурӯғи маърифат",
+        "description": "Ҷойи якум аз рӯйи номинатсияи технологияҳои иттилоотӣ, 19 ноябри соли 2021.",
+        "category": "Информатика",
+        "award": "Ҷойи якум",
+        "issuer": "Озмуни ҷумҳуриявии Тоҷикистон"
+      }
+    }
   },
   {
     "id": "eurasian-team-2021",
@@ -141,7 +317,23 @@
     "description": "Серебряная медаль команды.",
     "language": "ru",
     "source": null,
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "Eurasian Team Programming Olympiad",
+        "description": "Team silver medal.",
+        "category": "Informatics",
+        "award": "Silver",
+        "issuer": "Competition organising committee"
+      },
+      "tg": {
+        "title": "Олимпиадаи даставии Авруосиё оид ба барномасозӣ",
+        "description": "Медали нуқра дар мусобиқаи даставӣ.",
+        "category": "Информатика",
+        "award": "Нуқра",
+        "issuer": "Кумитаи тадорукоти мусобиқа"
+      }
+    }
   },
   {
     "id": "vkoshp-2021",
@@ -153,7 +345,23 @@
     "description": "Командная олимпиада, 12 декабря 2021 года.",
     "language": "ru",
     "source": "https://nerc.itmo.ru/school/archive/2021-2022/ru-olymp-team-russia-2021-standings.html",
-    "file": "/assets/documents/vkoshp-2021/v1.pdf"
+    "file": "/assets/documents/vkoshp-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "VKOSHP — Third-Degree Diploma",
+        "description": "Open All-Russian Team Programming Olympiad for School Students, 12 December 2021.",
+        "category": "Informatics",
+        "award": "Third degree",
+        "issuer": "VKOSHP Organising Committee"
+      },
+      "tg": {
+        "title": "ВКОШП — дипломи дараҷаи сеюм",
+        "description": "Олимпиадаи кушоди умумирусиягии даставии хонандагон оид ба барномасозӣ, 12 декабри соли 2021.",
+        "category": "Информатика",
+        "award": "Дараҷаи сеюм",
+        "issuer": "Кумитаи тадорукоти ВКОШП"
+      }
+    }
   },
   {
     "id": "phystech-international-math-2021",
@@ -165,7 +373,23 @@
     "description": "Онлайн-этап, диплом III степени, 27 октября 2021 года.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/phystech-international-math-2021/v1.pdf"
+    "file": "/assets/documents/phystech-international-math-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Phystech.International — Mathematics",
+        "description": "Online round, third-degree diploma, 27 October 2021.",
+        "category": "Mathematics",
+        "award": "Third degree",
+        "issuer": "Moscow Institute of Physics and Technology (MIPT)"
+      },
+      "tg": {
+        "title": "Phystech.International — математика",
+        "description": "Даври онлайн, дипломи дараҷаи сеюм, 27 октябри соли 2021.",
+        "category": "Математика",
+        "award": "Дараҷаи сеюм",
+        "issuer": "Донишкадаи физикаю техникаи Москва (МФТИ)"
+      }
+    }
   },
   {
     "id": "phystech-international-informatics-2021",
@@ -177,7 +401,23 @@
     "description": "Диплом II степени онлайн-этапа.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/phystech-international-informatics-2021/v1.pdf"
+    "file": "/assets/documents/phystech-international-informatics-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Phystech.International — Informatics",
+        "description": "Second-degree diploma in the online round.",
+        "category": "Informatics",
+        "award": "Second degree",
+        "issuer": "Moscow Institute of Physics and Technology (MIPT)"
+      },
+      "tg": {
+        "title": "Phystech.International — информатика",
+        "description": "Дипломи дараҷаи дуюм дар даври онлайн.",
+        "category": "Информатика",
+        "award": "Дараҷаи дуюм",
+        "issuer": "Донишкадаи физикаю техникаи Москва (МФТИ)"
+      }
+    }
   },
   {
     "id": "hisor-recognition-2021",
@@ -189,7 +429,23 @@
     "description": "За первое место на республиканской олимпиаде, 26 августа 2021 года.",
     "language": "tg",
     "source": null,
-    "file": "/assets/documents/hisor-recognition-2021/v1.pdf"
+    "file": "/assets/documents/hisor-recognition-2021/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Recognition from the City of Hisor",
+        "description": "For first place at the national olympiad, 26 August 2021.",
+        "category": "Recognition",
+        "award": "Recognition",
+        "issuer": "Executive Authority of the City of Hisor"
+      },
+      "tg": {
+        "title": "Сипосномаи мақомоти шаҳри Ҳисор",
+        "description": "Барои ишғоли ҷойи якум дар олимпиадаи ҷумҳуриявӣ, 26 августи соли 2021.",
+        "category": "Ҷоизаҳо",
+        "award": "Сипоснома",
+        "issuer": "Мақомоти иҷроияи ҳокимияти давлатии шаҳри Ҳисор"
+      }
+    }
   },
   {
     "id": "izho-2022-bronze-medal",
@@ -201,7 +457,23 @@
     "description": "Информатика, 10–15 января 2022 года.",
     "language": "en",
     "source": "https://izho.kz/contest/results-izho-2022/",
-    "file": "/assets/documents/izho-2022-bronze-medal/v1.pdf"
+    "file": "/assets/documents/izho-2022-bronze-medal/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "IZhO 2022 — Bronze Medal",
+        "description": "Computer science, 10–15 January 2022.",
+        "category": "Informatics",
+        "award": "Bronze",
+        "issuer": "International Zhautykov Olympiad"
+      },
+      "tg": {
+        "title": "IZhO 2022 — медали биринҷӣ",
+        "description": "Аз фанни информатика, 10–15 январи соли 2022.",
+        "category": "Информатика",
+        "award": "Биринҷӣ",
+        "issuer": "Олимпиадаи байналмилалии Жаутиков"
+      }
+    }
   },
   {
     "id": "itmo-2022",
@@ -213,7 +485,23 @@
     "description": "Диплом II степени, 11 класс.",
     "language": "ru",
     "source": "https://nerc.itmo.ru/school/ioip/standings-2022.html",
-    "file": "/assets/documents/itmo-2022/v1.pdf"
+    "file": "/assets/documents/itmo-2022/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "ITMO School Olympiad in Informatics and Programming",
+        "description": "Second-degree diploma, Grade 11.",
+        "category": "Informatics",
+        "award": "Second degree",
+        "issuer": "Russian Council of School Olympiads (RSOSH) / ITMO University"
+      },
+      "tg": {
+        "title": "Олимпиадаи хонандагон оид ба информатика ва барномасозӣ (ИТМО)",
+        "description": "Дипломи дараҷаи дуюм, синфи 11.",
+        "category": "Информатика",
+        "award": "Дараҷаи дуюм",
+        "issuer": "Шӯрои олимпиадаҳои хонандагони Русия (РСОШ) / Донишгоҳи ИТМО"
+      }
+    }
   },
   {
     "id": "higher-test-2022",
@@ -225,7 +513,23 @@
     "description": "Диплом II степени, 11 класс.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/higher-test-2022/v1.pdf"
+    "file": "/assets/documents/higher-test-2022/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Vysshaya Proba (Высшая проба) — Informatics",
+        "description": "Second-degree diploma, Grade 11.",
+        "category": "Informatics",
+        "award": "Second degree",
+        "issuer": "Russian Council of School Olympiads (RSOSH)"
+      },
+      "tg": {
+        "title": "«Высшая проба» — информатика",
+        "description": "Дипломи дараҷаи дуюм, синфи 11.",
+        "category": "Информатика",
+        "award": "Дараҷаи дуюм",
+        "issuer": "Шӯрои олимпиадаҳои хонандагони Русия (РСОШ)"
+      }
+    }
   },
   {
     "id": "mipt-olympiad-2022",
@@ -237,7 +541,23 @@
     "description": "Диплом II степени.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/mipt-olympiad-2022/v1.pdf"
+    "file": "/assets/documents/mipt-olympiad-2022/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "MIPT Regional Physics and Mathematics Olympiad",
+        "description": "Second-degree diploma.",
+        "category": "Olympiads",
+        "award": "Second degree",
+        "issuer": "Moscow Institute of Physics and Technology (MIPT)"
+      },
+      "tg": {
+        "title": "Олимпиадаи сайёри МФТИ аз физика ва математика",
+        "description": "Дипломи дараҷаи дуюм.",
+        "category": "Олимпиадаҳо",
+        "award": "Дараҷаи дуюм",
+        "issuer": "Донишкадаи физикаю техникаи Москва (МФТИ)"
+      }
+    }
   },
   {
     "id": "ioi-2022-bronze-medal",
@@ -249,7 +569,23 @@
     "description": "143-е место, 179 баллов. Единственная медаль сборной Таджикистана на IOI 2022.",
     "language": "en",
     "source": "https://stats.ioinformatics.org/people/7295",
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "IOI 2022 — Bronze Medal",
+        "description": "143rd place, 179 points; the only medal for Team Tajikistan at IOI 2022.",
+        "category": "Informatics",
+        "award": "Bronze",
+        "issuer": "International Olympiad in Informatics"
+      },
+      "tg": {
+        "title": "IOI 2022 — медали биринҷӣ",
+        "description": "Ҷойи 143-юм, 179 хол; ягона медали дастаи Тоҷикистон дар IOI 2022.",
+        "category": "Информатика",
+        "award": "Биринҷӣ",
+        "issuer": "International Olympiad in Informatics"
+      }
+    }
   },
   {
     "id": "tajik-informatics-2022",
@@ -261,7 +597,23 @@
     "description": "Бронзовая медаль.",
     "language": "tg",
     "source": null,
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "National Informatics Olympiad",
+        "description": "Bronze medal.",
+        "category": "Informatics",
+        "award": "Bronze",
+        "issuer": "National organising committee"
+      },
+      "tg": {
+        "title": "Олимпиадаи ҷумҳуриявӣ аз фанни информатика",
+        "description": "Медали биринҷӣ.",
+        "category": "Информатика",
+        "award": "Биринҷӣ",
+        "issuer": "Кумитаи тадорукоти ҷумҳуриявӣ"
+      }
+    }
   },
   {
     "id": "phystech-alpha-2022",
@@ -273,7 +625,23 @@
     "description": "Лауреат благотворительной премии.",
     "language": "ru",
     "source": "https://alpha.phystech-union.org/tpost/erb01c9fr1-pobediteli-blagotvoritelnoi-premii-physt",
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "Phystech-Alpha",
+        "description": "Recipient of the charitable award.",
+        "category": "Education",
+        "award": "Prize",
+        "issuer": "Phystech Union"
+      },
+      "tg": {
+        "title": "Phystech-Alpha",
+        "description": "Барандаи ҷоизаи хайриявӣ.",
+        "category": "Таҳсилот",
+        "award": "Ҷоиза",
+        "issuer": "«Физтех-Союз»"
+      }
+    }
   },
   {
     "id": "hotam-teaching-certificate",
@@ -285,7 +653,23 @@
     "description": "20 октября 2023 года. Подтверждает преподавание в юниорской олимпиадной группе в 2021/22 учебном году.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/hotam-teaching-certificate/v1.pdf"
+    "file": "/assets/documents/hotam-teaching-certificate/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Teaching Certificate",
+        "description": "Issued on 20 October 2023; confirms teaching in a junior olympiad group during the 2021/22 academic year.",
+        "category": "Teaching",
+        "award": "Certificate",
+        "issuer": "Hisor branch of Hotam & P.V. Lyceum"
+      },
+      "tg": {
+        "title": "Маълумотнома дар бораи фаъолияти омӯзгорӣ",
+        "description": "20 октябри соли 2023 дода шудааст; фаъолияти омӯзгориро дар гурӯҳи олимпиадии наврасон дар соли таҳсили 2021/22 тасдиқ мекунад.",
+        "category": "Омӯзгорӣ",
+        "award": "Маълумотнома",
+        "issuer": "Филиали литсей-интернати «Хотам ва П.В.» дар шаҳри Ҳисор"
+      }
+    }
   },
   {
     "id": "kulcha-demo-day-2025",
@@ -297,7 +681,23 @@
     "description": "Первое место на конкурсе стартапов, командный приз 100 000 рублей.",
     "language": "ru",
     "source": "https://t.me/fpmi_startup/277",
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "KULCHA — MIPT Demo Day",
+        "description": "First place in the startup competition; team prize of RUB 100,000.",
+        "category": "Projects",
+        "award": "First place",
+        "issuer": "MIPT School of Applied Mathematics and Informatics (FPMI)"
+      },
+      "tg": {
+        "title": "KULCHA — Demo Day-и ФПМИ МФТИ",
+        "description": "Ҷойи якум дар озмуни стартапҳо; ҷоизаи даставӣ ба маблағи 100 000 рубл.",
+        "category": "Лоиҳаҳо",
+        "award": "Ҷойи якум",
+        "issuer": "Физтех-мактаби математикаи амалӣ ва информатикаи МФТИ (ФПМИ)"
+      }
+    }
   },
   {
     "id": "mipt-bachelor-diploma-2026",
@@ -309,7 +709,23 @@
     "description": "Прикладная математика и информатика, 01.03.02; выдан 2 июля 2026 года.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/mipt-bachelor-diploma-2026/v1.pdf"
+    "file": "/assets/documents/mipt-bachelor-diploma-2026/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "MIPT Bachelor's Degree",
+        "description": "Applied Mathematics and Computer Science, 01.03.02; issued on 2 July 2026.",
+        "category": "Education",
+        "award": "Diploma",
+        "issuer": "Moscow Institute of Physics and Technology (MIPT)"
+      },
+      "tg": {
+        "title": "Дипломи бакалаври МФТИ",
+        "description": "Математикаи амалӣ ва информатика, 01.03.02; 2 июли соли 2026 дода шудааст.",
+        "category": "Таҳсилот",
+        "award": "Диплом",
+        "issuer": "Донишкадаи физикаю техникаи Москва (МФТИ)"
+      }
+    }
   },
   {
     "id": "kulcha-fastest-backend-award-2026",
@@ -321,7 +737,23 @@
     "description": "Награда за инженерную работу над KULCHA.",
     "language": "ru",
     "source": null,
-    "file": "/assets/documents/kulcha-fastest-backend-award-2026/v1.pdf"
+    "file": "/assets/documents/kulcha-fastest-backend-award-2026/v1.pdf",
+    "i18n": {
+      "en": {
+        "title": "Fastest Backend Award",
+        "description": "Recognition for engineering work on KULCHA.",
+        "category": "Projects",
+        "award": "Award",
+        "issuer": "MIPT School of Applied Mathematics and Informatics (FPMI)"
+      },
+      "tg": {
+        "title": "Дипломи «За самый быстрый бекенд»",
+        "description": "Ҷоиза барои фаъолияти муҳандисӣ дар лоиҳаи KULCHA.",
+        "category": "Лоиҳаҳо",
+        "award": "Ҷоиза",
+        "issuer": "Физтех-мактаби математикаи амалӣ ва информатикаи МФТИ (ФПМИ)"
+      }
+    }
   },
   {
     "id": "ministry-family-recognition",
@@ -333,6 +765,22 @@
     "description": "За вклад родителей в обучение, воспитание и олимпиадное движение.",
     "language": "tg",
     "source": null,
-    "file": null
+    "file": null,
+    "i18n": {
+      "en": {
+        "title": "Recognition of the Family",
+        "description": "For the parents' contribution to education, upbringing and the olympiad movement.",
+        "category": "Recognition",
+        "award": "Recognition",
+        "issuer": "Ministry of Education and Science of Tajikistan"
+      },
+      "tg": {
+        "title": "Сипоснома ба оила",
+        "description": "Барои саҳми падару модар дар таълиму тарбия ва рушди ҳаракати олимпиадӣ.",
+        "category": "Ҷоизаҳо",
+        "award": "Сипоснома",
+        "issuer": "Вазорати маориф ва илми Ҷумҳурии Тоҷикистон"
+      }
+    }
   }
 ]
