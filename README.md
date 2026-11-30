@@ -1,2 +1,9 @@
-# chsvmajburi.github.io
-Personal website, professional portfolio and digital archive of Shahrom Aminov.
+# Shahrom Aminov — personal website
+
+Русскоязычный статический сайт на GitHub Pages. Публикация: Settings → Pages → Deploy from a branch → main → /(root). Сборка не требуется, .nojekyll отключает Jekyll.
+
+Локально: `python3 -m http.server 8000`, открыть http://localhost:8000.
+
+Структура: разделы в каталогах с index.html, стили и JS в assets/, каталог достижений в data/achievements.json. В текущей версии HTML архива предварительно сформирован: при добавлении записи синхронизировать JSON, archive/index.html, отдельную страницу и sitemap.xml. Стабильные идентификаторы не менять. Для PDF использовать assets/documents/<id>/v1.pdf и указывать ссылку на странице записи после согласования. Не загружать оригиналы, приватные данные и материалы работодателей. Источники и личные материалы различать. Сайт не является независимым СМИ.
+
+Лицензия на весь репозиторий не предоставлена. Права на материалы принадлежат соответствующим правообладателям. Для повторного использования получить необходимое разрешение.
