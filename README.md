@@ -1,9 +1,14 @@
 # Shahrom Aminov — personal website
 
-Русскоязычный статический сайт на GitHub Pages. Публикация: Settings → Pages → Deploy from a branch → main → /(root). Сборка не требуется, .nojekyll отключает Jekyll.
+Static multilingual GitHub Pages website. English is the default at /, Russian at /ru/, Tajik at /tg/. Each language has separate HTML pages with canonical and reciprocal hreflang links. All PDF URLs stay language-neutral under assets/documents/<id>/v1.pdf.
 
-Локально: `python3 -m http.server 8000`, открыть http://localhost:8000.
+## Local development
+Run `python3 -m http.server 8000` and open http://localhost:8000. No build dependencies.
 
-Структура: разделы в каталогах с index.html, стили и JS в assets/, каталог достижений в data/achievements.json. В текущей версии HTML архива предварительно сформирован: при добавлении записи синхронизировать JSON, archive/index.html, отдельную страницу и sitemap.xml. Стабильные идентификаторы не менять. Для PDF использовать assets/documents/<id>/v1.pdf и указывать ссылку на странице записи после согласования. Не загружать оригиналы, приватные данные и материалы работодателей. Источники и личные материалы различать. Сайт не является независимым СМИ.
+## Deployment
+Settings → Pages → Deploy from a branch → main → /(root). The .nojekyll file disables Jekyll.
 
-Лицензия на весь репозиторий не предоставлена. Права на материалы принадлежат соответствующим правообладателям. Для повторного использования получить необходимое разрешение.
+## Archive
+data/achievements.json contains the Russian record fields, English and Tajik translations in i18n, and a shared file URL. The HTML pages are static; when adding a record update the JSON, all three archive indexes and detail pages, and sitemap.xml. Do not change existing slugs or PDF version URLs. Only publish approved, irreversibly redacted copies. Never commit original private documents.
+
+This is a personal website, not an independent media outlet. See COPYRIGHT.md for reuse and citation policy. No blanket open licence is granted.
